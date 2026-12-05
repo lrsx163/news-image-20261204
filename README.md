@@ -1,8 +1,8 @@
 # The World Today — Friday, December 4, 2026
 
-![Repo size](https://img.shields.io/github/repo-size/lrsx163/news-image-20261204)
-![Last commit](https://img.shields.io/github/last-commit/lrsx163/news-image-20261204)
-![License](https://img.shields.io/github/license/lrsx163/news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/lrsx163/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/lrsx163/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 A one-image front page summing up the world news of Friday, December 4, 2026,
 entered in make.fun's daily news-image competition
